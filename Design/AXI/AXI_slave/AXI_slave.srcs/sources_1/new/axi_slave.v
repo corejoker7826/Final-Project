@@ -86,6 +86,7 @@ module axi_slave #(parameter AXI_ADDR_WIDTH=32,
    reg [1:0] rstate,rnext;
    reg       write_done_seen;
 
+
 //=================WRITE OPRATION================//
 always@(posedge aclk )
 begin
