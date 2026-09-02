@@ -1,0 +1,9 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Project/Final-Project/Design/AXI/AXI_slave/AXI_slave.sim/sim_1/synth/func/xsim/tb_axi_sram_top_func_synth.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module axi_slave
+INFO: [VRFC 10-311] analyzing module axi_sram_top
+INFO: [VRFC 10-311] analyzing module single_port_sram
+INFO: [VRFC 10-311] analyzing module sram_controller
+INFO: [VRFC 10-311] analyzing module sram_interface
+INFO: [VRFC 10-311] analyzing module glbl
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Project/Final-Project/Design/AXI/AXI_slave/AXI_slave.srcs/sim_1/new/tb_axi_slave_top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_axi_sram_top

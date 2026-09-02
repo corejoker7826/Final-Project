@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_sram_controller_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_sram_controller" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000 ns"></ZoomStartTime>
+      <ZoomEndTime time="547.501 ns"></ZoomEndTime>
+      <Cursor1Time time="295.000 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="202"></NameColumnWidth>
+      <ValueColumnWidth column_width="181"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="25" />
+   <wvobject fp_name="/tb_sram_controller/aclk" type="logic">
+      <obj_property name="ElementShortName">aclk</obj_property>
+      <obj_property name="ObjectShortName">aclk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sram_controller/areset" type="logic">
+      <obj_property name="ElementShortName">areset</obj_property>
+      <obj_property name="ObjectShortName">areset</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sram_controller/wr_req" type="logic">
+      <obj_property name="ElementShortName">wr_req</obj_property>
+      <obj_property name="ObjectShortName">wr_req</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sram_controller/rd_req" type="logic">
+      <obj_property name="ElementShortName">rd_req</obj_property>
+      <obj_property name="ObjectShortName">rd_req</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sram_controller/wr_addr" type="array">
+      <obj_property name="ElementShortName">wr_addr[31:0]</obj_property>
+      <obj_property name="ObjectShortName">wr_addr[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+      <obj_property name="CustomSignalColor">#FFFF00</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sram_controller/wr_data" type="array">
+      <obj_property name="ElementShortName">wr_data[31:0]</obj_property>
+      <obj_property name="ObjectShortName">wr_data[31:0]</obj_property>
+      <obj_property name="CustomSignalColor">#FFFFFF</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sram_controller/wr_strb" type="array">
+      <obj_property name="ElementShortName">wr_strb[3:0]</obj_property>
+      <obj_property name="ObjectShortName">wr_strb[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sram_controller/wr_done" type="logic">
+      <obj_property name="ElementShortName">wr_done</obj_property>
+      <obj_property name="ObjectShortName">wr_done</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sram_controller/wr_resp" type="array">
+      <obj_property name="ElementShortName">wr_resp[1:0]</obj_property>
+      <obj_property name="ObjectShortName">wr_resp[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sram_controller/rd_addr" type="array">
+      <obj_property name="ElementShortName">rd_addr[31:0]</obj_property>
+      <obj_property name="ObjectShortName">rd_addr[31:0]</obj_property>
+      <obj_property name="CustomSignalColor">#FFFF00</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sram_controller/rd_data" type="array">
+      <obj_property name="ElementShortName">rd_data[31:0]</obj_property>
+      <obj_property name="ObjectShortName">rd_data[31:0]</obj_property>
+      <obj_property name="CustomSignalColor">#FFFFFF</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sram_controller/rd_valid" type="logic">
+      <obj_property name="ElementShortName">rd_valid</obj_property>
+      <obj_property name="ObjectShortName">rd_valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sram_controller/rd_resp" type="array">
+      <obj_property name="ElementShortName">rd_resp[1:0]</obj_property>
+      <obj_property name="ObjectShortName">rd_resp[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sram_controller/sram_addr" type="array">
+      <obj_property name="ElementShortName">sram_addr[7:0]</obj_property>
+      <obj_property name="ObjectShortName">sram_addr[7:0]</obj_property>
+      <obj_property name="Radix">BINARYRADIX</obj_property>
+      <obj_property name="CustomSignalColor">#FFFF00</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sram_controller/sram_wdata" type="array">
+      <obj_property name="ElementShortName">sram_wdata[31:0]</obj_property>
+      <obj_property name="ObjectShortName">sram_wdata[31:0]</obj_property>
+      <obj_property name="CustomSignalColor">#FFFFFF</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sram_controller/sram_en" type="logic">
+      <obj_property name="ElementShortName">sram_en</obj_property>
+      <obj_property name="ObjectShortName">sram_en</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sram_controller/sram_wen" type="logic">
+      <obj_property name="ElementShortName">sram_wen</obj_property>
+      <obj_property name="ObjectShortName">sram_wen</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sram_controller/sram_wstrb" type="array">
+      <obj_property name="ElementShortName">sram_wstrb[3:0]</obj_property>
+      <obj_property name="ObjectShortName">sram_wstrb[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sram_controller/sram_rdata" type="array">
+      <obj_property name="ElementShortName">sram_rdata[31:0]</obj_property>
+      <obj_property name="ObjectShortName">sram_rdata[31:0]</obj_property>
+      <obj_property name="CustomSignalColor">#FFFFFF</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sram_controller/sram_ready" type="logic">
+      <obj_property name="ElementShortName">sram_ready</obj_property>
+      <obj_property name="ObjectShortName">sram_ready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sram_controller/memory" type="array">
+      <obj_property name="ElementShortName">memory[0:255][31:0]</obj_property>
+      <obj_property name="ObjectShortName">memory[0:255][31:0]</obj_property>
+      <obj_property name="CustomSignalColor">#A52A2A</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sram_controller/i" type="array">
+      <obj_property name="ElementShortName">i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sram_controller/AXI_ADDR_WIDTH" type="array">
+      <obj_property name="ElementShortName">AXI_ADDR_WIDTH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">AXI_ADDR_WIDTH[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sram_controller/SRAM_ADDR_WIDTH" type="array">
+      <obj_property name="ElementShortName">SRAM_ADDR_WIDTH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">SRAM_ADDR_WIDTH[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_sram_controller/DATA_WIDTH" type="array">
+      <obj_property name="ElementShortName">DATA_WIDTH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">DATA_WIDTH[31:0]</obj_property>
+   </wvobject>
+</wave_config>

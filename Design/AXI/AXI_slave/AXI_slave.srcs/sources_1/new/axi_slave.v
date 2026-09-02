@@ -180,14 +180,14 @@ begin
    rstate        <= 2'b00;
   end
   else begin
-  
+  rd_req <= 1'b0;
   case(rstate) 
     RD_IDEL: begin
                 s_axi_arready <= 1'b0;
                if (s_axi_arvalid) begin
                         rd_addr       <= s_axi_araddr;
                         s_axi_arready <= 1'b1;
-                        rd_req         <= 1'b1;   // issue the read request downstream
+                        rd_req        <= 1'b1;   // issue the read request downstream
                         rstate        <= RD_ACCESS;
                end
               end

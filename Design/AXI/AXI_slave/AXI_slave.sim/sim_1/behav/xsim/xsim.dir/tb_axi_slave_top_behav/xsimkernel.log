@@ -1,0 +1,7 @@
+Running: xsim.dir/tb_axi_slave_top_behav/xsimk.exe -simmode gui -wdb tb_axi_slave_top_behav.wdb -simrunnum 0 -socket 52811
+Design successfully loaded
+Design Loading Memory Usage: 11372 KB (Peak: 11372 KB)
+Design Loading CPU Usage: 15 ms
+Simulation completed
+Simulation Memory Usage: 12436 KB (Peak: 12436 KB)
+Simulation CPU Usage: 46 ms

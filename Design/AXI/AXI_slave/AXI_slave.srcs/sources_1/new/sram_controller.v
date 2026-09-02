@@ -40,7 +40,7 @@ module sram_controller#(parameter AXI_ADDR_WIDTH  = 32,
      input wire [AXI_ADDR_WIDTH-1:0] rd_addr,
     output reg  [DATA_WIDTH-1:0]     rd_data, 
     output reg                       rd_valid,
-    output reg                       rd_resp,                    
+    output reg  [1:0]                rd_resp,                    
 
 //------------TO SRAM SIGNALS----------------//
      output reg [SRAM_ADDR_WIDTH-1:0] sram_addr,
@@ -61,12 +61,12 @@ module sram_controller#(parameter AXI_ADDR_WIDTH  = 32,
  
  address_decoder #(.AXI_ADDR_WIDTH(AXI_ADDR_WIDTH),.SRAM_ADDR_WIDTH(SRAM_ADDR_WIDTH))DUT1
                      (.axi_addr(wr_addr),
-                      .sram_addr(wr_sram_addr),
-                      .addr_valid(wr_addr_valid)
+                      .sram_addr(sram_wr_addr),
+                      .addr_valid(wr_valid)
                       );
   address_decoder #(.AXI_ADDR_WIDTH(AXI_ADDR_WIDTH),.SRAM_ADDR_WIDTH(SRAM_ADDR_WIDTH))DUT2
                      (.axi_addr(rd_addr),
-                      .sram_addr(rd_sram_addr),
+                      .sram_addr(sram_rd_addr),
                       .addr_valid(rd_addr_valid)
                       );
 //---------------FSM STATE-----------------//                     

@@ -1,0 +1,4 @@
+Running: xsim.dir/tb_axi_sram_top_behav/xsimk.exe -simmode gui -wdb tb_axi_sram_top_behav.wdb -simrunnum 0 -socket 58460
+Design successfully loaded
+Design Loading Memory Usage: 11264 KB (Peak: 11264 KB)
+Design Loading CPU Usage: 15 ms

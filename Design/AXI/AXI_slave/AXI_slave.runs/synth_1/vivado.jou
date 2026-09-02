@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Wed Sep  2 10:19:38 2026
+# Process ID         : 43888
+# Current directory  : D:/Project/Final-Project/Design/AXI/AXI_slave/AXI_slave.runs/synth_1
+# Command line       : vivado.exe -log axi_sram_top.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source axi_sram_top.tcl
+# Log file           : D:/Project/Final-Project/Design/AXI/AXI_slave/AXI_slave.runs/synth_1/axi_sram_top.vds
+# Journal file       : D:/Project/Final-Project/Design/AXI/AXI_slave/AXI_slave.runs/synth_1\vivado.jou
+# Running On         : Vinayak_Hasure
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : 12th Gen Intel(R) Core(TM) i7-12650H
+# CPU Frequency      : 2688 MHz
+# CPU Physical cores : 10
+# CPU Logical cores  : 16
+# Host memory        : 16802 MB
+# Swap memory        : 17686 MB
+# Total Virtual      : 34489 MB
+# Available Virtual  : 4442 MB
+#-----------------------------------------------------------
+source axi_sram_top.tcl -notrace
