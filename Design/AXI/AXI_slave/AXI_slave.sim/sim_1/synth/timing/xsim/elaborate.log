@@ -1,0 +1,21 @@
+Vivado Simulator v2025.1.0
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: C:/Xilinx/2025.1/Vivado/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 --maxdelay -L xil_defaultlib -L simprims_ver -L secureip --snapshot tb_axi_sram_top_time_synth -transport_int_delays -pulse_r 0 -pulse_int_r 0 -pulse_e 0 -pulse_int_e 0 xil_defaultlib.tb_axi_sram_top xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+WARNING: [VRFC 10-2861] module 'axi_sram_top' does not have a parameter named AXI_ADDR_WIDTH [D:/Project/Final-Project/Design/AXI/AXI_slave/AXI_slave.srcs/sim_1/new/tb_axi_slave_top.v:60]
+ERROR: [VRFC 10-2991] 'wr_addr' is not declared under prefix 'dut' [D:/Project/Final-Project/Design/AXI/AXI_slave/AXI_slave.srcs/sim_1/new/tb_axi_slave_top.v:74]
+ERROR: [VRFC 10-2991] 'wr_strb' is not declared under prefix 'dut' [D:/Project/Final-Project/Design/AXI/AXI_slave/AXI_slave.srcs/sim_1/new/tb_axi_slave_top.v:76]
+ERROR: [VRFC 10-2991] 'rd_req' is not declared under prefix 'dut' [D:/Project/Final-Project/Design/AXI/AXI_slave/AXI_slave.srcs/sim_1/new/tb_axi_slave_top.v:79]
+ERROR: [VRFC 10-2991] 'rd_addr' is not declared under prefix 'dut' [D:/Project/Final-Project/Design/AXI/AXI_slave/AXI_slave.srcs/sim_1/new/tb_axi_slave_top.v:80]
+ERROR: [VRFC 10-2991] 'wstate' is not declared under prefix 'DUT' [D:/Project/Final-Project/Design/AXI/AXI_slave/AXI_slave.srcs/sim_1/new/tb_axi_slave_top.v:86]
+ERROR: [VRFC 10-2991] 'rstate' is not declared under prefix 'DUT' [D:/Project/Final-Project/Design/AXI/AXI_slave/AXI_slave.srcs/sim_1/new/tb_axi_slave_top.v:87]
+ERROR: [VRFC 10-2991] 'sram_wstrb' is not declared under prefix 'dut' [D:/Project/Final-Project/Design/AXI/AXI_slave/AXI_slave.srcs/sim_1/new/tb_axi_slave_top.v:94]
+ERROR: [VRFC 10-2991] 'sram_rdata' is not declared under prefix 'dut' [D:/Project/Final-Project/Design/AXI/AXI_slave/AXI_slave.srcs/sim_1/new/tb_axi_slave_top.v:95]
+ERROR: [VRFC 10-2991] 'state' is not declared under prefix 'u_controller' [D:/Project/Final-Project/Design/AXI/AXI_slave/AXI_slave.srcs/sim_1/new/tb_axi_slave_top.v:97]
+ERROR: [VRFC 10-2991] 'sram_strb' is not declared under prefix 'dut' [D:/Project/Final-Project/Design/AXI/AXI_slave/AXI_slave.srcs/sim_1/new/tb_axi_slave_top.v:101]
+ERROR: [VRFC 10-2991] 'sram_dout' is not declared under prefix 'dut' [D:/Project/Final-Project/Design/AXI/AXI_slave/AXI_slave.srcs/sim_1/new/tb_axi_slave_top.v:103]
+ERROR: [VRFC 10-2991] 'state' is not declared under prefix 'u_sram_interface' [D:/Project/Final-Project/Design/AXI/AXI_slave/AXI_slave.srcs/sim_1/new/tb_axi_slave_top.v:104]
+ERROR: [XSIM 43-3322] Static elaboration of top level Verilog design unit(s) in library work failed.

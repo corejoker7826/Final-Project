@@ -1,0 +1,6 @@
+0.7
+2020.2
+May 22 2025
+00:13:55
+D:/Project/Final-Project/Design/AXI/AXI_slave/AXI_slave.sim/sim_1/synth/timing/xsim/tb_axi_sram_top_time_synth.v,1792641747,verilog,,D:/Project/Final-Project/Design/AXI/AXI_slave/AXI_slave.srcs/sim_1/new/tb_axi_slave_top.v,,axi_slave;axi_sram_top;glbl;single_port_sram;sram_controller;sram_interface,,,C:/Xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+D:/Project/Final-Project/Design/AXI/AXI_slave/AXI_slave.srcs/sim_1/new/tb_axi_slave_top.v,1788324289,verilog,,,,tb_axi_sram_top,,,C:/Xilinx/2025.1/Vivado/data/rsb/busdef,,,,,

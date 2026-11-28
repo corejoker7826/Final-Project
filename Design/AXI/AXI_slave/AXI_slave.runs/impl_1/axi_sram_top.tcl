@@ -97,7 +97,6 @@ proc step_failed { step } {
 OPTRACE "impl_1" END { }
 }
 
-set_msg_config -id {Common 17-41} -limit 10000000
 
 OPTRACE "impl_1" START { ROLLUP_1 }
 OPTRACE "Phase: Init Design" START { ROLLUP_AUTO }
@@ -108,30 +107,12 @@ set rc [catch {
   set_param chipscope.maxJobs 4
   set_param general.usePosixSpawnForFork 1
   set_param runs.launchOptions { -jobs 8  }
-OPTRACE "create in-memory project" START { }
-  create_project -in_memory -part xc7z010clg400-1
-  set_property design_mode GateLvl [current_fileset]
-  set_param project.singleFileAddWarning.threshold 0
-OPTRACE "create in-memory project" END { }
-OPTRACE "set parameters" START { }
+  reset_param project.defaultXPMLibraries 
+  open_checkpoint D:/Project/Final-Project/Design/AXI/AXI_slave/AXI_slave.runs/impl_1/axi_sram_top.dcp
   set_property webtalk.parent_dir D:/Project/Final-Project/Design/AXI/AXI_slave/AXI_slave.cache/wt [current_project]
   set_property parent.project_path D:/Project/Final-Project/Design/AXI/AXI_slave/AXI_slave.xpr [current_project]
   set_property ip_output_repo D:/Project/Final-Project/Design/AXI/AXI_slave/AXI_slave.cache/ip [current_project]
   set_property ip_cache_permissions {read write} [current_project]
-OPTRACE "set parameters" END { }
-OPTRACE "add files" START { }
-  add_files -quiet D:/Project/Final-Project/Design/AXI/AXI_slave/AXI_slave.runs/synth_1/axi_sram_top.dcp
-OPTRACE "read constraints: implementation" START { }
-  read_xdc C:/Users/hasur/Downloads/axi_sram_top.xdc
-OPTRACE "read constraints: implementation" END { }
-OPTRACE "read constraints: implementation_pre" START { }
-OPTRACE "read constraints: implementation_pre" END { }
-OPTRACE "add files" END { }
-OPTRACE "link_design" START { }
-  link_design -top axi_sram_top -part xc7z010clg400-1 
-OPTRACE "link_design" END { }
-OPTRACE "gray box cells" START { }
-OPTRACE "gray box cells" END { }
 OPTRACE "init_design_reports" START { REPORT }
 OPTRACE "init_design_reports" END { }
 OPTRACE "init_design_write_hwdef" START { }

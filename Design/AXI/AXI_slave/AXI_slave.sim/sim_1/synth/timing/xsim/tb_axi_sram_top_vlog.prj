@@ -1,0 +1,7 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "C:/Xilinx/2025.1/Vivado/data/rsb/busdef" \
+"tb_axi_sram_top_time_synth.v" \
+"../../../../../AXI_slave.srcs/sim_1/new/tb_axi_slave_top.v" \
+
+# Do not sort compile order
+nosort
